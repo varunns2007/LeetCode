@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/varunns2007/LeetCode/tree/master/0394-decode-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/varunns2007/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Recursion
 |  |
 | ------- |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/varunns2007/LeetCode/tree/master/0496-next-greater-element-i) |
+| [1796-second-largest-digit-in-a-string](https://github.com/varunns2007/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
